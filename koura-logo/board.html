@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#F4F1EC;font-family:'Inter Display','Inter';}
+.grid{display:grid;grid-template-columns:repeat(2,600px);gap:24px;padding:24px}
+.card{background:#fff;border-radius:28px;height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.card.dark{background:#171717}
+.num{position:absolute;top:18px;left:22px;font-weight:800;font-size:22px;color:#F4510B}
+.tag{font-family:'Inter';font-weight:500;letter-spacing:.5px;color:#6b6b6b;font-size:16px;margin-top:10px}
+.dark .tag{color:#cfcfcf}
+</style></head><body><div class="grid">
+
+<!-- 1 : app icon K + speed lines -->
+<div class="card"><div class="num">1</div>
+<svg width="460" height="300" viewBox="0 0 460 300">
+ <rect x="20" y="60" width="180" height="180" rx="44" fill="#F4510B"/>
+ <g fill="#fff">
+  <rect x="78" y="100" width="30" height="100" rx="6"/>
+  <path d="M108 150 L150 100 L180 100 L135 150 L180 200 L150 200 Z"/>
+  <rect x="38" y="118" width="30" height="9" rx="4.5" opacity=".9"/>
+  <rect x="46" y="146" width="22" height="9" rx="4.5" opacity=".75"/>
+  <rect x="54" y="174" width="14" height="9" rx="4.5" opacity=".6"/>
+ </g>
+ <text x="228" y="168" font-family="Inter Display" font-weight="900" font-size="78" fill="#171717" letter-spacing="-2">Koura</text>
+ <text x="232" y="204" font-family="Inter" font-weight="700" font-size="22" fill="#F4510B" letter-spacing="9">ORDER</text>
+</svg>
+<div class="tag">Icône d'app + vitesse de livraison</div></div>
+
+<!-- 2 : o = assiette vue du dessus -->
+<div class="card"><div class="num">2</div>
+<svg width="520" height="300" viewBox="0 0 520 300">
+ <text x="30" y="190" font-family="Inter Display" font-weight="900" font-size="128" fill="#171717" letter-spacing="-4">K</text>
+ <circle cx="186" cy="146" r="44" fill="#F4510B"/>
+ <circle cx="186" cy="146" r="27" fill="none" stroke="#fff" stroke-width="5"/>
+ <path d="M172 92 q-6 -10 0 -20 M186 90 q-6 -12 0 -24 M200 92 q-6 -10 0 -20" stroke="#F4510B" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <text x="236" y="190" font-family="Inter Display" font-weight="900" font-size="128" fill="#171717" letter-spacing="-4">ura</text>
+ <text x="40" y="236" font-family="Inter" font-weight="600" font-size="20" fill="#6b6b6b" letter-spacing="2">Commandez. Savourez. Profitez.</text>
+</svg>
+<div class="tag">Le « o » est une assiette fumante</div></div>
+
+<!-- 3 : epingle + bol -->
+<div class="card"><div class="num">3</div>
+<svg width="480" height="300" viewBox="0 0 480 300">
+ <path d="M110 40 C55 40 22 80 22 126 C22 186 110 262 110 262 C110 262 198 186 198 126 C198 80 165 40 110 40 Z" fill="#F4510B"/>
+ <path d="M62 120 H158 A48 48 0 0 1 62 120 Z" fill="#fff"/>
+ <rect x="78" y="172" width="64" height="8" rx="4" fill="#fff"/>
+ <path d="M92 108 q-6 -10 0 -20 M110 106 q-6 -12 0 -24 M128 108 q-6 -10 0 -20" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <text x="222" y="160" font-family="Inter Display" font-weight="900" font-size="76" fill="#171717" letter-spacing="-2">Koura</text>
+ <text x="226" y="196" font-family="Inter" font-weight="700" font-size="21" fill="#F4510B" letter-spacing="8">ORDER</text>
+</svg>
+<div class="tag">Livraison chez toi + plat chaud</div></div>
+
+<!-- 4 : version sombre du 1 -->
+<div class="card dark"><div class="num">4</div>
+<svg width="460" height="300" viewBox="0 0 460 300">
+ <circle cx="110" cy="150" r="90" fill="#F4510B"/>
+ <g fill="#171717">
+  <rect x="78" y="100" width="30" height="100" rx="6"/>
+  <path d="M108 150 L150 100 L180 100 L135 150 L180 200 L150 200 Z"/>
+ </g>
+ <circle cx="168" cy="92" r="11" fill="#fff"/>
+ <text x="228" y="168" font-family="Inter Display" font-weight="900" font-size="78" fill="#fff" letter-spacing="-2">Koura</text>
+ <text x="232" y="204" font-family="Inter" font-weight="700" font-size="22" fill="#F4510B" letter-spacing="9">ORDER</text>
+</svg>
+<div class="tag">Version sombre, pour les sacs et scooters</div></div>
+
+</div></body></html>
