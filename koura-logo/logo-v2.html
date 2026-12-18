@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#F4F1EC;font-family:'Inter Display','Inter'}
+.grid{display:grid;grid-template-columns:repeat(2,600px);gap:24px;padding:24px}
+.card{background:#fff;border-radius:28px;height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.dark{background:#171717}.org{background:#F4510B}
+.tag{position:absolute;bottom:20px;font-family:Inter;font-weight:500;color:#777;font-size:15px}.dark .tag,.org .tag{color:#eee}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <!-- marque : K penche + toque + cloche + traits de vitesse -->
+ <g id="mark">
+  <g transform="skewX(-12)">
+   <rect x="62" y="70" width="34" height="120" rx="7"/>
+   <path d="M96 132 L146 70 L184 70 L131 132 L184 190 L146 190 Z"/>
+  </g>
+  <rect x="2" y="96" width="44" height="10" rx="5"/>
+  <rect x="-6" y="122" width="40" height="10" rx="5" opacity=".75"/>
+  <rect x="-14" y="148" width="34" height="10" rx="5" opacity=".5"/>
+  <!-- toque posee sur la tige du K -->
+  <g class="hat">
+   <circle cx="46" cy="44" r="14"/><circle cx="64" cy="34" r="17"/><circle cx="82" cy="44" r="14"/>
+   <rect x="36" y="44" width="56" height="20" rx="4"/>
+  </g>
+  <!-- cloche -->
+  <path d="M180 150 A40 40 0 0 1 260 150 Z"/>
+  <circle cx="220" cy="104" r="6"/>
+  <rect x="172" y="156" width="96" height="9" rx="4.5"/>
+ </g>
+</defs></svg>
+<div class="grid">
+
+<div class="card"><svg width="540" height="320" viewBox="-30 0 600 320">
+ <g fill="#F4510B" transform="translate(0,20)"><use href="#mark"/></g>
+ 
+ 
+ <text x="318" y="160" font-family="Inter Display" font-weight="900" font-size="84" fill="#171717" letter-spacing="-2" transform="skewX(-8)" >Koura</text>
+ <text x="300" y="200" font-family="Inter" font-weight="800" font-size="24" fill="#F4510B" letter-spacing="10">ORDER</text>
+ <text x="40" y="285" font-family="Inter" font-weight="600" font-size="19" fill="#555" letter-spacing="1">Commandez. Savourez. Profitez.</text>
+ <path d="M40 300 Q250 290 470 300" stroke="#F4510B" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg><div class="tag">Logo horizontal</div></div>
+
+<div class="card"><svg width="440" height="380" viewBox="0 0 440 380">
+ <g fill="#F4510B" transform="translate(95,0)"><use href="#mark"/></g>
+ 
+ <text x="220" y="282" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="92" fill="#171717" letter-spacing="-2">Koura</text>
+ <text x="220" y="322" text-anchor="middle" font-family="Inter" font-weight="800" font-size="24" fill="#F4510B" letter-spacing="12">ORDER</text>
+ <text x="220" y="356" text-anchor="middle" font-family="Inter" font-weight="600" font-size="17" fill="#555">Commandez. Savourez. Profitez.</text>
+</svg><div class="tag">Logo vertical</div></div>
+
+<div class="card"><svg width="300" height="300" viewBox="0 0 300 300">
+ <rect x="0" y="0" width="300" height="300" rx="66" fill="#F4510B"/>
+ <g fill="#fff" transform="translate(32,46) scale(.95)"><use href="#mark"/></g>
+ 
+</svg><div class="tag">Icone de l'application</div></div>
+
+<div class="card dark"><svg width="540" height="320" viewBox="-30 0 600 320">
+ <g fill="#F4510B" transform="translate(0,20)"><use href="#mark"/></g>
+ 
+ <text x="318" y="160" font-family="Inter Display" font-weight="900" font-size="84" fill="#fff" letter-spacing="-2" transform="skewX(-8)">Koura</text>
+ <text x="300" y="200" font-family="Inter" font-weight="800" font-size="24" fill="#F4510B" letter-spacing="10">ORDER</text>
+</svg><div class="tag">Sacs, scooters, tenues</div></div>
+</div></body></html>
